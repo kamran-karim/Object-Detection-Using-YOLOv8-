@@ -1,0 +1,11 @@
+# Recorded Colab versions; ancillary versions were not logged.
+ultralytics==8.4.261
+# PyTorch in Colab: 2.14.1+cu130 (use the runtime CUDA-compatible build)
+torch
+numpy
+pandas
+Pillow
+matplotlib
+opencv-python
+PyYAML
+ipython
